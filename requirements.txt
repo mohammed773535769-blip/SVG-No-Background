@@ -1,0 +1,17 @@
+pillow==11.1.0
+numpy==1.26.4
+scipy==1.13.1
+opencv-python-headless==4.10.0.84
+onnxruntime==1.19.2
+protobuf==5.29.3
+numba==0.60.0
+llvmlite==0.43.0
+scikit-image==0.24.0
+tifffile==2024.8.30
+imageio==2.36.1
+networkx==3.4.2
+pymatting==1.1.14
+pooch==1.8.2
+rembg[cpu]==2.0.67
+vtracer==0.6.15
+tkinterdnd2==0.4.3
